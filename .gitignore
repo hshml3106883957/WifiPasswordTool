@@ -1,0 +1,18 @@
+# Build output and local test artifacts
+build/
+*.o
+*.obj
+*.dmp
+*.log
+trace.log
+
+# Portable toolchains downloaded by build.ps1
+tools/mingw-x64/
+tools/mingw-x86/
+tools/downloads/
+tools/7zr.exe
+
+# Temporary files
+*.tmp
+Thumbs.db
+desktop.ini

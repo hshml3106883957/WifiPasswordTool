@@ -1,0 +1,2 @@
+80094844d96e71703ca7f94cc513a18d452f2c9c0ca281474fcc7aa18e740fcf  WifiPasswordTool_x64.exe
+bfc8d7373f4aba910cc32caef5862e1fba072e611279aac882a488ecfad6179e  WifiPasswordTool_x86.exe

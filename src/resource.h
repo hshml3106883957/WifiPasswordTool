@@ -1,0 +1,21 @@
+#pragma once
+
+#define IDI_APP 101
+#define IDR_ACCEL 102
+
+#define IDC_REFRESH 1001
+#define IDC_SAVE 1002
+#define IDC_OPEN_FOLDER 1003
+#define IDC_ADMIN 1004
+#define IDC_AUTOSAVE 1005
+#define IDC_SEARCH 1006
+#define IDC_LIST 1007
+#define IDC_PATH 1008
+#define IDC_STATUS 1009
+#define IDC_EMPTY 1010
+
+#define IDM_COPY_PASSWORD 2001
+#define IDM_COPY_SSID 2002
+#define IDM_COPY_ALL 2003
+#define IDM_SAVE 2004
+#define IDM_OPEN_FOLDER 2005

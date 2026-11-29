@@ -1,0 +1,38 @@
+#pragma code_page(65001)
+#include <windows.h>
+#include "resource.h"
+
+IDI_APP ICON "app.ico"
+1 RT_MANIFEST "app.manifest"
+
+IDR_ACCEL ACCELERATORS
+BEGIN
+    VK_F5, IDC_REFRESH, VIRTKEY
+    "S", IDC_SAVE, VIRTKEY, CONTROL
+END
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "CompanyName", "WifiPasswordTool"
+            VALUE "FileDescription", "WiFi 密码查看器"
+            VALUE "FileVersion", "1.0.0"
+            VALUE "InternalName", "WifiPasswordTool"
+            VALUE "LegalCopyright", "仅供本人设备使用"
+            VALUE "OriginalFilename", "WifiPasswordTool.exe"
+            VALUE "ProductName", "WiFi 密码查看器"
+            VALUE "ProductVersion", "1.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x804, 1200
+    END
+END
